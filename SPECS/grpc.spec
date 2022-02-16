@@ -2009,6 +2009,9 @@ fi
 
 
 %changelog
+* Wed Feb 16 2022 Kaleb S. KEITHLEY <kkeithle [at] redhat.com> 1.41.1-6
+- (re)build with protobuf 3.19 for libarrow, ceph
+
 * Tue Dec 14 2021 Benjamin A. Beasley <code@musicinmybrain.net> 1.41.1-5
 - Dep. on cmake-filesystem is now auto-generated
 
