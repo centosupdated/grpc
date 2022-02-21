@@ -2201,7 +2201,7 @@ fi
 * Tue Jan 26 2021 Fedora Release Engineering <releng@fedoraproject.org> - 1.26.0-10
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
-* Thu Jan 14 08:46:34 CET 2021 Adrian Reber <adrian@lisas.de> - 1.26.0-9
+* Thu Jan 14 2021 Adrian Reber <adrian@lisas.de> - 1.26.0-9
 - Rebuilt for protobuf 3.14
 
 * Fri Nov 13 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 1.26.0-8
