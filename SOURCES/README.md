@@ -1,3 +1,0 @@
-# grpc
-
-The grpc package
